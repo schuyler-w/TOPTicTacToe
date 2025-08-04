@@ -1,0 +1,42 @@
+h1 {
+    text-align: center;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 150px);
+    gap: 15px;
+}
+
+.cell {
+    height: 150px;
+    width: 150px;
+    border-width: 5px;
+    border: black solid;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 72px;
+
+}
+
+.cell:hover {
+    background-color: grey;
+}
+
+.cell.win {
+    background-color: lightgreen;
+}
+
+.message {
+    margin-top: 20px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-align: center;
+}
