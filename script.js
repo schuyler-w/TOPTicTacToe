@@ -37,7 +37,6 @@ const GameController = (function() {
         if (winningCombo) {
             gameOver = true;
             DisplayController.setMessage(`${currentPlayer.name} wins!`);
-            DisplayController.highlightWin(winningCombo);
             return;
         }
 
@@ -100,13 +99,8 @@ const DisplayController = (function() {
         messageElement.textContent = msg;
     };
 
-    const highlightWin = (combo) => {
-        combo.forEach(i => {
-            boardElement.children[i].classList.add("win");
-        });
-    };
 
-    return { render, setMessage, highlightWin };
+    return { render, setMessage };
 })();
 
 const restartbtn = document.querySelector(".restart");
